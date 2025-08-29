@@ -1,0 +1,34 @@
+# ====================================
+# CodeIgniter 4 .gitignore
+# ====================================
+
+# Dependencias de Composer
+/vendor/
+
+# Archivos de entorno (NO subir credenciales)
+/.env
+/.env.*
+
+# Directorio writable (logs, cache, sesiones)
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/uploads/*
+
+# Permitir un .gitkeep para mantener carpetas vacías
+!/writable/*/.gitkeep
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de IDE/editores
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Archivos temporales de PHP o servidor
+*.bak
+*.swp
+*.tmp
